@@ -1,4 +1,3 @@
-Welcome to the Payroll wiki!
 ## Design: 
 * Content with AI
 * Images with Image Editor powered by AI
