@@ -1,2 +1,2 @@
 # Software
-[Postly](postly.ai)
+[About](https://github.com/TrackBuzo/Payroll/wiki/About)
