@@ -1,1 +1,2 @@
 About Postly
+[[New Page]]
