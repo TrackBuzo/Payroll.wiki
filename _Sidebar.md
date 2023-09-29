@@ -1,2 +1,2 @@
 # Software
-## * [Postly](postly.ai)
+* [Postly](postly.ai)
