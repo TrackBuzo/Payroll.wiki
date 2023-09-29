@@ -8,7 +8,7 @@
 * Images with Image Editor powered by AI
 * Videos with Video Editor powered by AI
 * Link Management tools
-<a name="section-1">## Publish at scale</a>
+<a name="section-2">## Publish at scale</a>
 * One-Click publishing to the best social platforms
 * Right tools for you campaign management:
 * Instant publishing
@@ -17,7 +17,7 @@
 * Recurring Post
 * Analytics
 * Mobile App for publishing on the go and sharing everywhere
-<a name="section-1">## Analytics</a>
+<a name="section-3">## Analytics</a>
 
 ## Reference websites: 
 https://later.com/
