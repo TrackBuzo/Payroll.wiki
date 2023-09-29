@@ -3,12 +3,15 @@
 - [Section 2](#section-2)
 - [Section 3](#section-3)
 
-<a name="section-1">## Design: </a>
+## Section 1
+## Design:
 * Content with AI
 * Images with Image Editor powered by AI
 * Videos with Video Editor powered by AI
 * Link Management tools
-<a name="section-2">## Publish at scale</a>
+
+## Section 2
+## Publish at scale
 * One-Click publishing to the best social platforms
 * Right tools for you campaign management:
 * Instant publishing
@@ -17,7 +20,9 @@
 * Recurring Post
 * Analytics
 * Mobile App for publishing on the go and sharing everywhere
-<a name="section-3">## Analytics</a>
+
+## Section 3
+## Analytics
 
 ## Reference websites: 
 https://later.com/
