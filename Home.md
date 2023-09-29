@@ -1,1 +1,3 @@
-Welcome to the Payroll wiki!
+<!-- toc -->
+***
+This what we actually wanted.
