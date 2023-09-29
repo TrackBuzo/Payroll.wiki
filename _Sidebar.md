@@ -1,1 +1,1 @@
-# Custom side bar
+[[Home]]
